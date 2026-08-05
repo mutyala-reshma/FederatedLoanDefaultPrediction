@@ -1,0 +1,22 @@
+Federated Ensemble Evaluation
+========================================
+
+Accuracy : 0.9600
+Precision: 0.9358
+Recall   : 0.8870
+F1 Score : 0.9107
+ROC AUC  : 0.9399
+
+Confusion Matrix
+[[756  14]
+ [ 26 204]]
+
+Classification Report
+              precision    recall  f1-score   support
+
+           0       0.97      0.98      0.97       770
+           1       0.94      0.89      0.91       230
+
+    accuracy                           0.96      1000
+   macro avg       0.95      0.93      0.94      1000
+weighted avg       0.96      0.96      0.96      1000

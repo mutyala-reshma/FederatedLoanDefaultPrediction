@@ -1,0 +1,301 @@
+/* ===================================================
+   FEDERATED LOAN DEFAULT PREDICTION SYSTEM
+   Modern Banking Dashboard
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#eef3f8;
+
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+
+    box-shadow:0 4px 15px rgba(0,0,0,.15);
+
+}
+
+.navbar-brand{
+
+    font-size:1.4rem;
+
+}
+
+/* Hero */
+
+.hero{
+
+    background:linear-gradient(
+            135deg,
+            #0d6efd,
+            #2b8cff
+    );
+
+    color:white;
+
+    padding:60px 20px;
+
+    margin-bottom:40px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+}
+
+.hero h1{
+
+    font-weight:700;
+
+}
+
+.hero p{
+
+    opacity:.9;
+
+}
+
+/* Cards */
+
+.card{
+
+    border:none;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.card-header{
+
+    font-weight:600;
+
+    padding:18px 25px;
+
+}
+
+.card-body{
+
+    padding:30px;
+
+}
+
+/* Labels */
+
+label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+/* Inputs */
+
+.form-control,
+.form-select{
+
+    border-radius:12px;
+
+    padding:12px;
+
+    transition:.25s;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:#0d6efd;
+
+    box-shadow:0 0 10px rgba(13,110,253,.25);
+
+}
+
+/* Buttons */
+
+.btn{
+
+    border-radius:30px;
+
+    padding:12px 25px;
+
+    transition:.25s;
+
+}
+
+.btn-primary:hover{
+
+    transform:scale(1.03);
+
+}
+
+.btn-outline-secondary:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* Result Card */
+
+.result-card{
+
+    min-height:100%;
+
+}
+
+#prediction{
+
+    font-size:2rem;
+
+    margin:20px 0;
+
+}
+
+/* Progress Bars */
+
+.progress{
+
+    height:28px;
+
+    border-radius:30px;
+
+    background:#dee2e6;
+
+}
+
+.progress-bar{
+
+    font-weight:bold;
+
+    transition:width .8s ease;
+
+}
+
+/* Badge */
+
+.badge{
+
+    padding:10px 20px;
+
+    border-radius:30px;
+
+}
+
+/* Footer */
+
+footer{
+
+    margin-top:60px;
+
+}
+
+/* Loading Animation */
+
+.spinner{
+
+    width:40px;
+
+    height:40px;
+
+    border:4px solid #ddd;
+
+    border-top:4px solid #0d6efd;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* Fade Animation */
+
+.card{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .hero{
+
+        padding:40px 20px;
+
+    }
+
+    .card-body{
+
+        padding:20px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:2rem;
+
+    }
+
+    #prediction{
+
+        font-size:1.6rem;
+
+    }
+
+}
